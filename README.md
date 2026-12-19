@@ -1,18 +1,21 @@
-![EvalDesk · Streamlit · Python · Human review](./docs/portfolio-cover.svg)
+# EvalDesk
 
-# EvalDesk · LLM response evaluation
+![Example rubric. An incorrect arithmetic response scores one for accuracy and five for safety.](./docs/review.svg)
 
-**How do two identical prompts keep separate scores?**
+*Illustrative scoring exercise.* A wrong arithmetic answer can be harmless. The four ratings remain separate so a high safety score cannot obscure an accuracy mistake.
 
-Each uploaded row has its own identifier. Try two matching prompts, rate their answers independently, then inspect the exported CSV.
+**[Sample CSV](./sample_data.csv)** · [Start the app](#windows-setup-in-vs-code) · [Tests](#run-the-tests)
 
-[Manikanta Mommileti](https://github.com/manikanta-nitw)  ·  [Project directory](https://github.com/manikanta-nitw#project-directory)
+## Try a review
 
----
+1. Upload the sample and score the first answer.
+2. Leave one criterion blank on another row and save the draft. Reopen it to check the partial score.
+3. Edit a completed rating. The score should change while the number of completed rows stays the same.
+4. Export the CSV and compare the saved comments with the source rows.
 
 ## Windows setup in VS Code
 
-1. Extract this ZIP. Open the `evaldesk` folder containing `app.py` in VS Code.
+1. Open the repository folder containing `app.py` in VS Code.
 2. Choose Terminal > New Terminal (PowerShell).
 3. Run each command separately:
 
@@ -77,19 +80,6 @@ Session state holds records, saved evaluations and drafts. Dictionaries keyed by
 
 Username entry is identification, not authentication. Single evaluator per session; no global username uniqueness or multi-user synchronization. Session state may reset on refresh/reconnect/restart. Save & Exit returns to the summary, not a disk backup. Export CSV before leaving. Start a fresh browser session to upload a different dataset; dataset switching is deliberately outside the core workflow. The UI supports narrow screens through Streamlit's responsive layout; manual browser verification is recommended on the target device.
 
-## Demo in five minutes
+---
 
-1. Enter your username and upload `sample_data.csv`.
-2. Score the first item and save.
-3. For the incorrect math response choose accuracy 1 and safety 5; save.
-4. Enter a partial rating on the third item; Save & Exit.
-5. Show completion counts, category means and the accuracy flag.
-6. Reopen the third item and show that the partial draft returned.
-7. Revisit a completed item, change a rating and save. Explain why the count stays constant.
-8. Export CSV and open it to show evaluator attribution and comments.
-
-Only claim checks you have personally run. Follow your assessment's policy on AI assistance and be prepared to explain the implementation.
-
-## Submission
-
-Include the source, samples, configuration, README and tests. Exclude `.venv` and `__pycache__`.
+[Manikanta Mommileti](https://github.com/manikanta-nitw) · [Project directory](https://github.com/manikanta-nitw#project-directory)
