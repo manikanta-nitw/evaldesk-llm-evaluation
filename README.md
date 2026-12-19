@@ -1,6 +1,14 @@
-# EvalDesk — LLM Response Evaluation Dashboard
+![EvalDesk · Streamlit · Python · Human review](./docs/portfolio-cover.svg)
 
-A local, single-evaluator workspace for reviewing uploaded LLM responses. No model API, database or API key is required.
+# EvalDesk · LLM response evaluation
+
+**How do two identical prompts keep separate scores?**
+
+Each uploaded row has its own identifier. Try two matching prompts, rate their answers independently, then inspect the exported CSV.
+
+[Manikanta Mommileti](https://github.com/manikanta-nitw)  ·  [Project directory](https://github.com/manikanta-nitw#project-directory)
+
+---
 
 ## Windows setup in VS Code
 
